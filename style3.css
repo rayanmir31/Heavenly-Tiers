@@ -1,0 +1,24 @@
+/* ==================== ABOUT US ==================== */
+.about {
+  color: var(--gold);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  animation: fadeInDown 1.5s ease;
+}
+
+.about + div h1 {
+  color: var(--primary-blue);
+  font-size: 2.5rem;
+  animation: fadeInUp 1.5s ease;
+}
+
+.about + div p {
+  max-width: 900px;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-top: 10px;
+  color: var(--dark);
+  animation: fadeIn 2s ease;
+}
+
+

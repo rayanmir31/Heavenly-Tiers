@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heavenly Tiers</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style4.css">
+<script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-database.js"></script>
+</head>
+<body>
+
+  <!-- Navbar Placeholder -->
+  <div id="navbar-placeholder"></div>
+  <script src="app.js"></script>
+  <script>loadNavbar();</script>
+
+  <br>
+  <marquee behavior="scroll" direction="left" scrollamount="5"
+    style="background-color:#f0f8ff; border-top:3px solid #d4af37; border-bottom:3px solid #d4af37;
+    padding:10px; font-weight:600; color:black; font-family:'Poppins', sans-serif; font-size:x-large;">
+    Kindly  &nbsp;&nbsp;&nbsp;Placed &nbsp;&nbsp;&nbsp;Your&nbsp;&nbsp; &nbsp;Order&nbsp;&nbsp;&nbsp; On &nbsp;&nbsp;&nbsp;WhatsApp
+  </marquee>
+<center>
+  <div class="contact-section">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+      <div class="mb-3">
+        <label for="name" class="form-label fw-semibold">Full Name</label>
+        <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label fw-semibold">Email Address</label>
+        <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label fw-semibold">Message</label>
+        <textarea class="form-control" id="message" rows="4" placeholder="Type your message..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+
+    <div class="contact-info mt-4">
+      <p><i class="fa-solid fa-phone"></i> +923352655272</p>
+      <p><i class="fa-solid fa-envelope"></i>Heavenlytiers20@gmail.com</p>
+      <p><i class="fa-solid fa-location-dot"></i> Federal B- Area Block 1, Sharifabad, Karachi</p><br>
+
+      <a href="https://www.facebook.com/share/171DaLrmYK/" target="_blank"><i class="fa-brands fa-facebook-f" style="font-size: 2rem; color: #1877f2;"></i></a>
+      <a href="https://www.instagram.com/heavenly_tiers?igsh=ZTBudzlhc2Jxb2I=" target="_blank"><i class="fa-brands fa-instagram" style="font-size: 2rem; color: #bc1888;"></i></a>
+      <a href="https://wa.me/923352655272" target="_blank"><i class="fa-brands fa-whatsapp" style="font-size: 2rem; color: #25D366;"></i></a>
+    </div>
+
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3618.588422190718!2d67.05339325!3d24.912016899999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33f0f1e85a303%3A0x8eb0ba0f66c6a795!2sSharifabad%20Block%201%20Gulberg%20Town%2C%20Karachi!5e0!3m2!1sen!2s!4v1760259237306!5m2!1sen!2s" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 11">
+    <div id="successToast" class="toast align-items-center text-bg-success border-0" role="alert">
+      <div class="d-flex">
+        <div class="toast-body">Message sent successfully!</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+      </div>
+    </div>
+
+    <div id="errorToast" class="toast align-items-center text-bg-danger border-0" role="alert">
+      <div class="d-flex">
+        <div class="toast-body">Error sending message!</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+      </div>
+    </div>
+  </div>
+</center>
+ 
+ 
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+ <footer class="bg-dark text-light pt-5 pb-3 mt-5">
+      <div class="container">
+        <div class="row text-center text-md-start">
+
+          <!-- Logo & About -->
+          <div class="col-md-4 mb-4">
+            <img src="./heavenly tiers images/logo.png" alt="Heavenly Tiers Logo" width="100" class="mb-3">
+            <p>
+              Heavenly Tiers creates delightful cakes and sweets made with love, 
+              perfect for every occasion. Taste the difference in every bite.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="col-md-4 mb-4">
+            <h5 class="fw-bold">Quick Links</h5>
+            <ul class="list-unstyled">
+              <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+              <li><a href="About.html" class="text-light text-decoration-none">About Us</a></li>
+              <li><a href="Gallery.html" class="text-light text-decoration-none">Gallery</a></li>
+              <li><a href="prices.html" class="text-light text-decoration-none">Prices</a></li>
+              <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Social Links -->
+          <div class="col-md-4 mb-4">
+            <h5 class="fw-bold">Follow Us</h5>
+            <a href="https://www.facebook.com/share/171DaLrmYK/" target="_blank" class="text-light me-3 fs-4">
+              <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com/heavenly_tiers?igsh=ZTBudzlhc2Jxb2I=" target="_blank" class="text-light fs-4">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+
+        </div>
+        <hr class="border-light">
+        <p class="text-center mb-0">&copy; 2025 Heavenly Tiers. All Rights Reserved.</p>
+      </div>
+    </footer>
+ 
+</body>
+ <script src="contact.js"></script>
+</html>
+
+
